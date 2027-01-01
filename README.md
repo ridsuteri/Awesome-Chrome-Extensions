@@ -55,6 +55,7 @@ If you'd like to use these extensions for yourself, or perhaps use parts of it a
 The **Main Motive of this project** is to make you ❎fall ☑️rise in love with Javascript. You will be in love with the beauty of Javascript.
 
 So, What are you waiting for? 😏
+- [Neo Cortex](https://neocortexai.in) - Suite of 40+ free, privacy-first Chrome extensions, local-first PDF tools, and native iOS apps.
 
 
 # Tech-Stack :
